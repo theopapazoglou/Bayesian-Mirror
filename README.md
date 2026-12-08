@@ -1,7 +1,7 @@
 # Bayesian-Mirror
 
 This repository contains the code accompanying the paper 
-> **Bayesian Mirror for False Discovery Rate Control.**. (https://arxiv.org/abs/2611.38639v1)
+> **Bayesian Mirror for False Discovery Rate Control.** (https://arxiv.org/abs/2611.38639v1)
 
 It includes the Bayesian mirror implementation, Python ports of the competing methods, and scripts that reproduce the simulation studies, the semi-synthetic study on real expression data and the computational cost comparison.
 
